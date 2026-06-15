@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#10140f" />
+  <title>ForgeLine AI | Rolling Wrench Diesel</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/icon-192.svg" />
+  <link rel="stylesheet" href="styles/app.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="brand-watermark" aria-hidden="true">
+      <div class="shield-mark">RW</div>
+      <div class="watermark-text">ROLLING WRENCH DIESEL</div>
+    </div>
+
+    <header class="topbar">
+      <button class="icon-btn" data-action="toggle-menu" aria-label="Menu">☰</button>
+      <div class="brand-lockup">
+        <div class="brand-badge">RW</div>
+        <div><strong>ForgeLine AI</strong><small>Rolling Wrench Diesel Command System</small></div>
+      </div>
+      <div class="status-pill"><span></span> Ready</div>
+    </header>
+
+    <aside id="drawer" class="drawer" aria-label="Main menu">
+      <button data-route="dashboard">Command Deck</button>
+      <button data-route="ask">Ask ForgeLine</button>
+      <button data-route="vision">Vision Scan</button>
+      <button data-route="vin">VIN / Truck ID</button>
+      <button data-route="parts">Parts Grid</button>
+      <button data-route="faults">Fault Doctor</button>
+      <button data-route="procedure">Procedure Genius</button>
+      <button data-route="verified">Verified Fixes</button>
+      <button data-route="repairhud">Repair HUD</button>
+      <button data-route="quote">Quotes / Invoices</button>
+      <button data-route="settings">Settings</button>
+    </aside>
+
+    <main id="app" class="content" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="Quick navigation">
+      <button data-route="dashboard"><b>⌂</b><span>Home</span></button>
+      <button data-route="ask"><b>◆</b><span>AI</span></button>
+      <button data-route="vision"><b>◉</b><span>Vision</span></button>
+      <button data-route="parts"><b>⚙</b><span>Parts</span></button>
+      <button data-route="quote"><b>▣</b><span>Money</span></button>
+    </nav>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
